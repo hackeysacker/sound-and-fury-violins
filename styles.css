@@ -478,13 +478,8 @@ body { padding-bottom: 4.25rem; }
 /* ---- Allen lead photo: elephant, shown whole ---- */
 .allen-lead img { aspect-ratio: 960 / 670; object-position: 50% 50%; }
 
-/* ---- More about Allen ---- */
-.more-info { margin-top: 1.5rem; }
-.more-info summary { display: inline-flex; list-style: none; cursor: pointer; }
-.more-info summary::-webkit-details-marker { display: none; }
-.more-info .more-open, .more-info[open] .more-closed { display: none; }
-.more-info[open] .more-open { display: inline; }
-.more-body { margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
-.more-body h3 { font-family: var(--display); font-size: 1.4rem; font-weight: 500; color: var(--bone); margin: 0 0 .9rem; }
-.more-body p { color: var(--muted); font-size: 1rem; line-height: 1.65; margin: 0 0 1rem; }
-.more-info[open] ~ * { }
+/* ---- Allen full bio ---- */
+.allen { align-items: start; }
+.bio p { color: var(--bone); opacity: .86; font-size: 1.02rem; line-height: 1.65; margin: 0 0 1rem; }
+.bio p:first-child { font-size: 1.15rem; opacity: 1; }
+@media (min-width: 821px) { .allen-lead { position: sticky; top: 96px; } }
