@@ -457,3 +457,8 @@ em { font-style: italic; color: var(--varnish); }
 .site-nav .nav-cta { white-space: nowrap; }
 
 .call-number { white-space: nowrap; font-size: clamp(2rem, 3.6vw, 3rem); }
+
+/* ---- Appointment-only tag beside text links ---- */
+.appt { display: inline-block; margin-left: .55em; padding-left: .6em; border-left: 1px solid currentColor; font-size: .82em; font-weight: 500; opacity: .85; white-space: nowrap; }
+dd .appt { border-left: 0; padding-left: 0; opacity: .7; }
+@media (max-width: 1180px) and (min-width: 821px) { .site-nav .nav-cta .appt { display: none; } }
