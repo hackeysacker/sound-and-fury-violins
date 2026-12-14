@@ -474,3 +474,12 @@ body { padding-bottom: 4.25rem; }
   .sticky-note span { display: none; }
   .sticky-note { font-size: .9rem; }
 }
+
+/* ---- Hero: elephant photo shown whole ---- */
+@media (min-width: 821px) {
+  .hero { grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr); }
+  .hero-photo { align-self: start; margin-top: clamp(48px, 7vw, 96px); min-height: 0; aspect-ratio: 960 / 670; }
+  .hero-photo img { object-position: 50% 50%; }
+  .hero-photo::after { background: linear-gradient(90deg, var(--ink) 0%, rgba(18,13,11,0) 14%); }
+}
+@media (max-width: 820px) { .hero-photo { aspect-ratio: 960 / 670; } .hero-photo img { object-position: 50% 50%; } }
