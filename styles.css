@@ -482,4 +482,3 @@ body { padding-bottom: 4.25rem; }
 .allen { align-items: start; }
 .bio p { color: var(--bone); opacity: .86; font-size: 1.02rem; line-height: 1.65; margin: 0 0 1rem; }
 .bio p:first-child { font-size: 1.15rem; opacity: 1; }
-@media (min-width: 821px) { .allen-lead { position: sticky; top: 96px; } }
