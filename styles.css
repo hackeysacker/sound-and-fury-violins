@@ -482,3 +482,14 @@ body { padding-bottom: 4.25rem; }
 .allen { align-items: start; }
 .bio p { color: var(--bone); opacity: .86; font-size: 1.02rem; line-height: 1.65; margin: 0 0 1rem; }
 .bio p:first-child { font-size: 1.15rem; opacity: 1; }
+
+/* ---- Call, text or email ---- */
+#book { scroll-margin-top: 110px; }
+.contact-actions, .sticky-actions { display: flex; flex-wrap: wrap; gap: .6rem; }
+.sticky-actions { flex-wrap: nowrap; }
+.sticky-note em { font-style: normal; opacity: .8; margin-left: .5em; }
+.contact dd a { overflow-wrap: anywhere; }
+@media (max-width: 560px) {
+  .sticky-note .sticky-num { display: none; }
+  .sticky-note em { display: block; margin: 0; font-size: .8rem; }
+}
