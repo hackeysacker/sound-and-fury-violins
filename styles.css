@@ -79,7 +79,6 @@ em { font-style: italic; color: var(--varnish); }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
 .brand-mark { width: 46px; height: 46px; flex: none; }
 .brand-name { font-family: var(--display); font-size: 1.2rem; line-height: 1.1; }
-.brand-name span { font-style: italic; color: var(--muted); }
 .site-nav { display: flex; align-items: center; gap: clamp(14px, 2.2vw, 30px); }
 .site-nav a { font-size: 0.92rem; font-weight: 500; text-decoration: none; color: var(--muted); padding: 8px 0; }
 .site-nav a:hover { color: var(--bone); }
@@ -492,4 +491,11 @@ body { padding-bottom: 4.25rem; }
 @media (max-width: 560px) {
   .sticky-note .sticky-num { display: none; }
   .sticky-note em { display: block; margin: 0; font-size: .8rem; }
+}
+
+/* ---- Phone: tidy line breaks in the name and main button ---- */
+.brand-name { text-wrap: balance; }
+@media (max-width: 560px) {
+  .hero .btn-primary { flex-wrap: wrap; justify-content: center; white-space: nowrap; row-gap: 4px; }
+  .hero .btn-primary .appt { flex-basis: 100%; text-align: center; margin-left: 0; padding-left: 0; border-left: 0; }
 }
